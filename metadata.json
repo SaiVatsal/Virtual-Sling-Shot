@@ -1,0 +1,8 @@
+{
+  "name": "Virtual Slingshot",
+  "description": "webcam bubble shooter.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
